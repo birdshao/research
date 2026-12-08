@@ -1,16 +1,16 @@
-# AI Agent GitHub 雷达 — 2026-12-06
+# AI Agent GitHub 雷达 — 2026-12-07
 
-> 统计时间：2026-12-06 15:38:22 CST  ·  时区：`America/Chicago`  ·  候选项目：**558**  ·  成功查询：**20/20**
+> 统计时间：2026-12-07 21:21:49 CST  ·  时区：`America/Chicago`  ·  候选项目：**572**  ·  成功查询：**20/20**
 
 ## 今日概览
 
 | 指标 | 数值 |
 |---|---:|
-| 纳入跟踪的项目 | 558 |
-| 与最近快照可比 | 402 |
-| 与约 7 日前快照可比 | 386 |
-| 最近 30 天有推送 | 478 |
-| 今日首次进入雷达 | 156 |
+| 纳入跟踪的项目 | 572 |
+| 与最近快照可比 | 384 |
+| 与约 7 日前快照可比 | 373 |
+| 最近 30 天有推送 | 493 |
+| 今日首次进入雷达 | 188 |
 
 ## 增长最快
 
@@ -18,26 +18,26 @@
 
 | # | 项目 | Stars | 近期日增 | 7日增量* | 7日增幅* | 最近推送 | Growth |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33,392 | +585.0 | +7,738 | +30.2% | <1天 | 98.9 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | 160,028 | +1,902.0 | +15,046 | +10.4% | <1天 | 98.8 |
-| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39,582 | +721.0 | +5,026 | +14.5% | <1天 | 98.6 |
-| 4 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,248 | +468.0 | +4,635 | +5.1% | <1天 | 96.8 |
-| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,654 | +438.0 | +4,022 | +4.3% | <1天 | 95.8 |
-| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 104,470 | +819.0 | +3,046 | +3.0% | <1天 | 95.7 |
-| 7 | [yetone/magpie](https://github.com/yetone/magpie) | 46,204 | +221.0 | +2,990 | +6.9% | <1天 | 95.1 |
-| 8 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 14,789 | +224.0 | +2,232 | +17.8% | <1天 | 94.6 |
-| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,370 | +429.0 | +3,357 | +2.7% | 1天 | 94.4 |
-| 10 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 22,621 | +291.0 | +4,025 | +21.6% | <1天 | 94.2 |
-| 11 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,549 | +346.0 | +4,653 | +2.2% | <1天 | 93.9 |
-| 12 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205,894 | +520.0 | +4,515 | +2.2% | 14天 | 93.3 |
-| 13 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317,661 | +582.0 | +4,735 | +1.5% | 4天 | 92.6 |
-| 14 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,782 | +373.0 | +2,827 | +1.8% | <1天 | 92.5 |
-| 15 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65,946 | +183.0 | +1,684 | +2.6% | <1天 | 91.1 |
-| 16 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 64,770 | +210.0 | +1,364 | +2.2% | <1天 | 90.8 |
-| 17 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,962 | +244.0 | +1,773 | +1.5% | <1天 | 90.6 |
-| 18 | [trycua/cua](https://github.com/trycua/cua) | 34,563 | +230.0 | +1,300 | +3.9% | <1天 | 90.4 |
-| 19 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,629 | +244.0 | +1,745 | +1.5% | 1天 | 90.3 |
-| 20 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26,481 | +100.0 | +1,558 | +6.3% | <1天 | 90.2 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 163,807 | +3,779.0 | +16,119 | +10.9% | <1天 | 99.0 |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 34,256 | +864.0 | +7,074 | +26.0% | <1天 | 99.0 |
+| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 40,335 | +753.0 | +4,849 | +13.7% | <1天 | 98.4 |
+| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 105,625 | +1,155.0 | +3,755 | +3.7% | <1天 | 96.5 |
+| 5 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,710 | +462.0 | +4,127 | +4.5% | <1天 | 96.5 |
+| 6 | [yetone/magpie](https://github.com/yetone/magpie) | 46,662 | +458.0 | +2,802 | +6.4% | <1天 | 96.3 |
+| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 97,157 | +503.0 | +3,648 | +3.9% | <1天 | 95.8 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,852 | +482.0 | +3,138 | +2.5% | 2天 | 94.4 |
+| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 318,631 | +970.0 | +4,844 | +1.5% | <1天 | 94.2 |
+| 10 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 23,068 | +447.0 | +3,475 | +17.7% | <1天 | 93.9 |
+| 11 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,705 | +811.0 | +4,327 | +2.1% | 15天 | 93.6 |
+| 12 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,023 | +474.0 | +4,145 | +1.9% | <1天 | 93.3 |
+| 13 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 118,345 | +716.0 | +2,086 | +1.8% | 2天 | 92.5 |
+| 14 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158,237 | +455.0 | +2,727 | +1.8% | <1天 | 92.4 |
+| 15 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 66,263 | +317.0 | +1,652 | +2.6% | <1天 | 92.2 |
+| 16 | [trycua/cua](https://github.com/trycua/cua) | 34,962 | +399.0 | +1,484 | +4.4% | <1天 | 91.3 |
+| 17 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83,079 | +317.0 | +1,581 | +1.9% | <1天 | 90.9 |
+| 18 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26,690 | +209.0 | +1,389 | +5.5% | <1天 | 90.9 |
+| 19 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87,231 | +446.0 | +1,425 | +1.7% | <1天 | 90.8 |
+| 20 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,280 | +318.0 | +1,765 | +1.5% | <1天 | 90.7 |
 
 ## 当前最热
 
@@ -45,26 +45,26 @@
 
 | # | 项目 | Stars | Forks | 近期日增 | 7日增量* | 活跃度 | Hot |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 160,028 | 10,316 | +1,902.0 | +15,046 | <1天 | 98.2 |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33,392 | 12,021 | +585.0 | +7,738 | <1天 | 95.6 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,654 | 9,193 | +438.0 | +4,022 | <1天 | 95.5 |
-| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 104,470 | 7,162 | +819.0 | +3,046 | <1天 | 95.0 |
-| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,549 | 11,654 | +346.0 | +4,653 | <1天 | 95.0 |
-| 6 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,370 | 8,581 | +429.0 | +3,357 | 1天 | 94.6 |
-| 7 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,248 | 2,720 | +468.0 | +4,635 | <1天 | 94.5 |
-| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317,661 | 46,527 | +582.0 | +4,735 | 4天 | 94.3 |
-| 9 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,782 | 15,186 | +373.0 | +2,827 | <1天 | 94.0 |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205,894 | 11,875 | +520.0 | +4,515 | 14天 | 93.9 |
-| 11 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39,582 | 1,893 | +721.0 | +5,026 | <1天 | 93.4 |
-| 12 | [yetone/magpie](https://github.com/yetone/magpie) | 46,204 | 4,273 | +221.0 | +2,990 | <1天 | 92.7 |
-| 13 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,962 | 20,007 | +244.0 | +1,773 | <1天 | 92.4 |
-| 14 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,558 | 36,606 | +300.0 | +2,807 | <1天 | 92.1 |
-| 15 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,629 | 10,639 | +244.0 | +1,745 | 1天 | 91.7 |
-| 16 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,614 | 14,601 | +203.0 | +1,448 | <1天 | 91.2 |
-| 17 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65,946 | 7,937 | +183.0 | +1,684 | <1天 | 91.1 |
-| 18 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 64,770 | 9,595 | +210.0 | +1,364 | <1天 | 91.1 |
-| 19 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 85,912 | 11,767 | +193.0 | +1,640 | 4天 | 90.7 |
-| 20 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76,396 | 59,620 | +243.0 | +1,055 | <1天 | 90.3 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 163,807 | 10,515 | +3,779.0 | +16,119 | <1天 | 98.5 |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 34,256 | 12,385 | +864.0 | +7,074 | <1天 | 95.8 |
+| 3 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 105,625 | 7,271 | +1,155.0 | +3,755 | <1天 | 95.7 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 318,631 | 46,662 | +970.0 | +4,844 | <1天 | 95.6 |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 97,157 | 9,261 | +503.0 | +3,648 | <1天 | 95.5 |
+| 6 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,852 | 8,612 | +482.0 | +3,138 | 2天 | 94.6 |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,023 | 11,588 | +474.0 | +4,145 | <1天 | 94.5 |
+| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,710 | 2,741 | +462.0 | +4,127 | <1天 | 94.4 |
+| 9 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,705 | 11,941 | +811.0 | +4,327 | 15天 | 94.1 |
+| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158,237 | 15,230 | +455.0 | +2,727 | <1天 | 94.0 |
+| 11 | [yetone/magpie](https://github.com/yetone/magpie) | 46,662 | 4,330 | +458.0 | +2,802 | <1天 | 93.6 |
+| 12 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 40,335 | 1,924 | +753.0 | +4,849 | <1天 | 93.5 |
+| 13 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 118,345 | 10,701 | +716.0 | +2,086 | 2天 | 93.3 |
+| 14 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,280 | 20,067 | +318.0 | +1,765 | <1天 | 92.5 |
+| 15 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87,231 | 15,926 | +446.0 | +1,425 | <1天 | 92.2 |
+| 16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 292,016 | 36,679 | +458.0 | +2,664 | 1天 | 92.2 |
+| 17 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 66,263 | 7,968 | +317.0 | +1,652 | <1天 | 92.0 |
+| 18 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83,079 | 6,441 | +317.0 | +1,581 | <1天 | 91.2 |
+| 19 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 65,036 | 9,652 | +266.0 | +1,397 | <1天 | 90.9 |
+| 20 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 86,207 | 11,802 | +295.0 | +1,542 | 5天 | 90.9 |
 
 ## 新兴项目
 
@@ -72,26 +72,26 @@
 
 | # | 项目 | Stars | Stars/天 | 7日增量* | 创建天数 | 最近推送 | Emerging |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39,582 | 950.1 | +5,026 | 42 | <1天 | 98.9 |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33,392 | 574.6 | +7,738 | 58 | <1天 | 98.9 |
-| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,248 | 1317.0 | +4,635 | 72 | <1天 | 98.1 |
-| 4 | [yetone/magpie](https://github.com/yetone/magpie) | 46,204 | 630.2 | +2,990 | 73 | <1天 | 97.5 |
-| 5 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,558 | 2546.3 | +2,807 | 114 | <1天 | 93.0 |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205,894 | 1163.5 | +4,515 | 177 | 14天 | 93.0 |
-| 7 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 14,789 | 128.5 | +2,232 | 115 | <1天 | 93.0 |
-| 8 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,594 | 252.2 | +720 | 129 | <1天 | 92.2 |
-| 9 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 12,984 | 86.3 | +344 | 150 | <1天 | 86.1 |
-| 10 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13,411 | 105.1 | +274 | 128 | <1天 | 85.6 |
-| 11 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 6,035 | 95.2 | +652 | 63 | 16天 | 85.3 |
-| 12 | [makecindy/cindy](https://github.com/makecindy/cindy) | 11,033 | 81.0 | +229 | 136 | <1天 | 84.2 |
-| 13 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 2,927 | 80.5 | +228 | 36 | 24天 | 80.4 |
-| 14 | [relatedb/relate](https://github.com/relatedb/relate) | 751 | 24.0 | +236 | 31 | <1天 | 78.7 |
-| 15 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 10,485 | 58.5 | +132 | 179 | 2天 | 78.0 |
-| 16 | [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 5,253 | 37.0 | +117 | 142 | <1天 | 77.9 |
-| 17 | [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,536 | 30.2 | +112 | 51 | <1天 | 76.9 |
-| 18 | [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) | 329 | 12.4 | +322 | 27 | <1天 | 75.2 |
-| 19 | [google/mantis](https://github.com/google/mantis) | 2,951 | 17.0 | +92 | 173 | <1天 | 72.0 |
-| 20 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2,171 | 18.0 | +77 | 120 | 2天 | 71.7 |
+| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 40,335 | 945.5 | +4,849 | 43 | <1天 | 99.0 |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 34,256 | 579.5 | +7,074 | 59 | <1天 | 98.9 |
+| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,710 | 1305.4 | +4,127 | 73 | <1天 | 98.1 |
+| 4 | [yetone/magpie](https://github.com/yetone/magpie) | 46,662 | 627.9 | +2,802 | 74 | <1天 | 97.8 |
+| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6,071 | 525.2 | +1,863 | 12 | <1天 | 97.8 |
+| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,705 | 1161.5 | +4,327 | 178 | 15天 | 92.9 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 292,016 | 2528.2 | +2,664 | 116 | 1天 | 92.9 |
+| 8 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,737 | 251.4 | +771 | 130 | <1天 | 92.2 |
+| 9 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13,058 | 86.2 | +372 | 151 | <1天 | 86.5 |
+| 10 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13,458 | 104.7 | +258 | 129 | <1天 | 85.3 |
+| 11 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 6,101 | 94.8 | +622 | 64 | 17天 | 85.1 |
+| 12 | [makecindy/cindy](https://github.com/makecindy/cindy) | 11,080 | 80.7 | +237 | 137 | <1天 | 84.4 |
+| 13 | [andylizf/open-daytona](https://github.com/andylizf/open-daytona) | 315 | 39.4 | +194 | 8 | <1天 | 81.9 |
+| 14 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 2,953 | 79.0 | +180 | 37 | 25天 | 79.6 |
+| 15 | [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 5,272 | 36.8 | +117 | 143 | <1天 | 78.1 |
+| 16 | [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,552 | 29.9 | +93 | 52 | <1天 | 75.9 |
+| 17 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2,199 | 18.1 | +92 | 121 | <1天 | 72.6 |
+| 18 | [0sec-labs/0security](https://github.com/0sec-labs/0security) | 1,784 | 16.3 | +97 | 110 | <1天 | 72.2 |
+| 19 | [google/mantis](https://github.com/google/mantis) | 2,955 | 17.0 | +84 | 174 | <1天 | 71.3 |
+| 20 | [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) | 1,930 | 14.7 | +62 | 131 | <1天 | 68.8 |
 
 <!-- AI_AGENT_PROJECT_INTRO_START -->
 ## 重点项目内容介绍
@@ -102,97 +102,97 @@
 
 - **方向**：编程、代码审查与开发者 Agent
 - **项目简介**：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **当前规模**：160,028 Stars · 10,316 Forks
+- **当前规模**：163,807 Stars · 10,515 Forks
 - **技术信息**：TypeScript · MIT · Topics: agent-ide / ai-agents / automation / bot / claude-code
-- **本期关注理由**：热度榜第 1 名（Hot 98.2）；增长榜第 2 名（近期约 +1,902.0 Stars/天）；最近 1 天内仍有代码推送。
+- **本期关注理由**：热度榜第 1 名（Hot 98.5）；增长榜第 1 名（近期约 +3,779.0 Stars/天）；最近 1 天内仍有代码推送。
 
-### 2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-- **方向**：编程、代码审查与开发者 Agent
-- **项目简介**：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- **当前规模**：33,392 Stars · 12,021 Forks
-- **技术信息**：Go · AGPL-3.0 · Topics: ai / ai-agents / artex / autonomous-agents / bug-bounty
-- **本期关注理由**：热度榜第 2 名（Hot 95.6）；增长榜第 1 名（近期约 +585.0 Stars/天）；新兴榜第 2 名（生命周期约 574.6 Stars/天）；最近 1 天内仍有代码推送。
-
-### 3. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+### 2. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
 - **方向**：通用 AI Agent 与 Agent 工具
 - **项目简介**：dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- **当前规模**：39,582 Stars · 1,893 Forks
+- **当前规模**：40,335 Stars · 1,924 Forks
 - **技术信息**：Dart · AGPL-3.0 · Topics: ai-agent / android / android-app / coding-agent / deepseek
-- **本期关注理由**：热度榜第 11 名（Hot 93.4）；增长榜第 3 名（近期约 +721.0 Stars/天）；新兴榜第 1 名（生命周期约 950.1 Stars/天）；最近 1 天内仍有代码推送。
+- **本期关注理由**：热度榜第 12 名（Hot 93.5）；增长榜第 3 名（近期约 +753.0 Stars/天）；新兴榜第 1 名（生命周期约 945.5 Stars/天）；最近 1 天内仍有代码推送。
 
-### 4. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+### 3. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+- **方向**：编程、代码审查与开发者 Agent
+- **项目简介**：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- **当前规模**：34,256 Stars · 12,385 Forks
+- **技术信息**：Go · AGPL-3.0 · Topics: ai / ai-agents / artex / autonomous-agents / bug-bounty
+- **本期关注理由**：热度榜第 2 名（Hot 95.8）；增长榜第 2 名（近期约 +864.0 Stars/天）；新兴榜第 2 名（生命周期约 579.5 Stars/天）；最近 1 天内仍有代码推送。
+
+### 4. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
 - **方向**：设计、内容与多媒体 Agent
-- **项目简介**：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- **当前规模**：96,654 Stars · 9,193 Forks
-- **技术信息**：TypeScript · Apache-2.0 · Topics: agent-skills / ai / ai-agents / ai-video / ai-video-editor
-- **本期关注理由**：热度榜第 3 名（Hot 95.5）；增长榜第 5 名（近期约 +438.0 Stars/天）；最近 1 天内仍有代码推送。
+- **项目简介**：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- **当前规模**：105,625 Stars · 7,271 Forks
+- **技术信息**：JavaScript · Apache-2.0 · Topics: agent-skills / ai-agents / architecture-diagram / claude-code / claude-skills
+- **本期关注理由**：热度榜第 3 名（Hot 95.7）；增长榜第 4 名（近期约 +1,155.0 Stars/天）；最近 1 天内仍有代码推送。
 
 ### 5. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
 - **方向**：编程、代码审查与开发者 Agent
 - **项目简介**：在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among t
-- **当前规模**：95,248 Stars · 2,720 Forks
+- **当前规模**：95,710 Stars · 2,741 Forks
 - **技术信息**：JavaScript · 许可证未标注 · Topics: ai-agents / deepseek / deepseek-harness / developer-tools / dsh
-- **本期关注理由**：热度榜第 7 名（Hot 94.5）；增长榜第 4 名（近期约 +468.0 Stars/天）；新兴榜第 3 名（生命周期约 1,317.0 Stars/天）；最近 1 天内仍有代码推送。
+- **本期关注理由**：热度榜第 8 名（Hot 94.4）；增长榜第 5 名（近期约 +462.0 Stars/天）；新兴榜第 3 名（生命周期约 1,305.4 Stars/天）；最近 1 天内仍有代码推送。
 
-### 6. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+### 6. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
-- **方向**：设计、内容与多媒体 Agent
-- **项目简介**：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-- **当前规模**：104,470 Stars · 7,162 Forks
-- **技术信息**：JavaScript · Apache-2.0 · Topics: agent-skills / ai-agents / architecture-diagram / claude-code / claude-skills
-- **本期关注理由**：热度榜第 4 名（Hot 95.0）；增长榜第 6 名（近期约 +819.0 Stars/天）；最近 1 天内仍有代码推送。
+- **方向**：研究、数据分析与垂直场景
+- **项目简介**：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- **当前规模**：318,631 Stars · 46,662 Forks
+- **技术信息**：JavaScript · MIT · Topics: ai-agents / anthropic / claude / claude-code / developer-tools
+- **本期关注理由**：热度榜第 4 名（Hot 95.6）；增长榜第 9 名（近期约 +970.0 Stars/天）；最近 1 天内仍有代码推送。
 
 ### 7. [yetone/magpie](https://github.com/yetone/magpie)
 
 - **方向**：编程、代码审查与开发者 Agent
 - **项目简介**：Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-- **当前规模**：46,204 Stars · 4,273 Forks
+- **当前规模**：46,662 Stars · 4,330 Forks
 - **技术信息**：Go · MIT · Topics: ai-agents / chatgpt / claude / claude-code / codex
-- **本期关注理由**：热度榜第 12 名（Hot 92.7）；增长榜第 7 名（近期约 +221.0 Stars/天）；新兴榜第 4 名（生命周期约 630.2 Stars/天）；最近 1 天内仍有代码推送。
+- **本期关注理由**：热度榜第 11 名（Hot 93.6）；增长榜第 6 名（近期约 +458.0 Stars/天）；新兴榜第 4 名（生命周期约 627.9 Stars/天）；最近 1 天内仍有代码推送。
 
-### 8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 8. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-- **方向**：浏览器、搜索与 Web 自动化
-- **项目简介**：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- **当前规模**：217,549 Stars · 11,654 Forks
-- **技术信息**：TypeScript · AGPL-3.0 · Topics: ai / ai-agents / ai-crawler / ai-scraping / ai-search
-- **本期关注理由**：热度榜第 5 名（Hot 95.0）；增长榜第 11 名（近期约 +346.0 Stars/天）；最近 1 天内仍有代码推送。
+- **方向**：设计、内容与多媒体 Agent
+- **项目简介**：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- **当前规模**：97,157 Stars · 9,261 Forks
+- **技术信息**：TypeScript · Apache-2.0 · Topics: agent-skills / ai / ai-agents / ai-video / ai-video-editor
+- **本期关注理由**：热度榜第 5 名（Hot 95.5）；增长榜第 7 名（近期约 +503.0 Stars/天）；最近 1 天内仍有代码推送。
 
-### 9. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+### 9. [nexu-io/opengame](https://github.com/nexu-io/opengame)
 
-- **方向**：通用 AI Agent 与 Agent 工具
-- **项目简介**：DeepSeek Harness: Everything is a Plugin.
-- **当前规模**：291,558 Stars · 36,606 Forks
-- **技术信息**：TypeScript · MIT · Topics: ai-agents / cordis / dsh / dsh-plugin
-- **本期关注理由**：热度榜第 14 名（Hot 92.1）；新兴榜第 5 名（生命周期约 2,546.3 Stars/天）；最近 1 天内仍有代码推送。
+- **方向**：编程、代码审查与开发者 Agent
+- **项目简介**：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playab
+- **当前规模**：6,071 Stars · 927 Forks
+- **技术信息**：TypeScript · Apache-2.0 · Topics: agent-skills / ai-agents / ai-game-generator / claude-code / codex
+- **本期关注理由**：新兴榜第 5 名（生命周期约 525.2 Stars/天）；最近 1 天内仍有代码推送。
 
 ### 10. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
 - **方向**：设计、内容与多媒体 Agent
 - **项目简介**：Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- **当前规模**：126,370 Stars · 8,581 Forks
+- **当前规模**：126,852 Stars · 8,612 Forks
 - **技术信息**：JavaScript · MIT · Topics: agent-skills / ai-agents / anti-slop / claude-code / codex
-- **本期关注理由**：热度榜第 6 名（Hot 94.6）；增长榜第 9 名（近期约 +429.0 Stars/天）；最近约 1 天内仍有代码推送。
+- **本期关注理由**：热度榜第 6 名（Hot 94.6）；增长榜第 8 名（近期约 +482.0 Stars/天）；最近约 2 天内仍有代码推送。
 
 ### 11. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 - **方向**：编程、代码审查与开发者 Agent
 - **项目简介**：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **当前规模**：205,894 Stars · 11,875 Forks
+- **当前规模**：206,705 Stars · 11,941 Forks
 - **技术信息**：JavaScript · MIT · Topics: agent-skills / ai-agents / claude / claude-code / claude-code-plugin
-- **本期关注理由**：热度榜第 10 名（Hot 93.9）；增长榜第 12 名（近期约 +520.0 Stars/天）；新兴榜第 6 名（生命周期约 1,163.5 Stars/天）；最近约 14 天内有代码推送。
+- **本期关注理由**：热度榜第 9 名（Hot 94.1）；增长榜第 11 名（近期约 +811.0 Stars/天）；新兴榜第 6 名（生命周期约 1,161.5 Stars/天）；最近约 15 天内有代码推送。
 
-### 12. [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
+### 12. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 - **方向**：浏览器、搜索与 Web 自动化
-- **项目简介**：A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
-- **当前规模**：14,789 Stars · 1,423 Forks
-- **技术信息**：TypeScript · 许可证未标注 · Topics: ai-agents / bun / codex / electron / local-first
-- **本期关注理由**：增长榜第 8 名（近期约 +224.0 Stars/天）；新兴榜第 7 名（生命周期约 128.5 Stars/天）；最近 1 天内仍有代码推送。
+- **项目简介**：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- **当前规模**：218,023 Stars · 11,588 Forks
+- **技术信息**：TypeScript · AGPL-3.0 · Topics: ai / ai-agents / ai-crawler / ai-scraping / ai-search
+- **本期关注理由**：热度榜第 7 名（Hot 94.5）；增长榜第 12 名（近期约 +474.0 Stars/天）；最近 1 天内仍有代码推送。
 
 <!-- AI_AGENT_PROJECT_INTRO_END -->
 
@@ -203,104 +203,104 @@
 
 | 项目 | 是否值得使用 | 社区分 | 置信度 | 核心依据 |
 |---|---|---:|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | **值得使用** | 84.0/100 | 中等 | 最近推送约 0 天前；社区健康 75%；活跃 Issue 样本关闭 0/1（0%）；贡献者至少 100 人。 |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **值得使用** | 86.7/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 4/6（67%），2 条开放 Issue 带风险信号；贡献者至少 100 人。 |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **值得试用** | 72.0/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/1（0%）；贡献者样本 3 人。 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **值得试用** | 80.5/100 | 中等 | 最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 3/10（30%），3 条开放 Issue 带风险信号；贡献者至少 100 人。 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **谨慎试用** | 66.0/100 | 中等 | 最近推送约 0 天前；社区健康 57%；活跃 Issue 样本关闭 2/16（12%），2 条开放 Issue 带风险信号；贡献者样本 53 人。 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | **值得使用** | 95.0/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 1/1（100%）；贡献者至少 100 人。 |
-| [yetone/magpie](https://github.com/yetone/magpie) | **谨慎试用** | 68.3/100 | 中等 | 最近推送约 0 天前；社区健康 42%；活跃 Issue 样本关闭 9/30（30%），2 条开放 Issue 带风险信号；贡献者至少 100 人。 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **值得试用** | 73.8/100 | 中等 | 最近推送约 0 天前；社区健康 62%；活跃 Issue 样本关闭 0/5（0%），3 条开放 Issue 带风险信号；贡献者至少 100 人。 |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **值得试用** | 78.9/100 | 中等 | 最近推送约 0 天前；社区健康 62%；Issue 样本不足；贡献者样本 74 人。 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **谨慎试用** | 68.6/100 | 中等 | 最近推送约 1 天前；社区健康 42%；活跃 Issue 样本关闭 3/16（19%），1 条开放 Issue 带风险信号；贡献者样本 27 人。 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **谨慎试用** | 69.5/100 | 中等 | 最近推送约 14 天前；社区健康 57%；活跃 Issue 样本关闭 1/8（12%）；贡献者至少 100 人。 |
-| [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | **谨慎试用** | 71.8/100 | 中等 | 最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 3/26（12%），6 条开放 Issue 带风险信号；贡献者样本 52 人。 |
+| [stablyai/orca](https://github.com/stablyai/orca) | **值得试用** | 73.6/100 | 中等 | 最近推送约 0 天前；社区健康 75%；活跃 Issue 样本关闭 0/9（0%），1 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **谨慎试用** | 65.2/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/5（0%）；贡献者样本 3 人。 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **值得使用** | 85.5/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 4/8（50%），1 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | **值得试用** | 80.0/100 | 中等 | 最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/7（0%），6 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **谨慎试用** | 69.6/100 | 中等 | 最近推送约 0 天前；社区健康 57%；活跃 Issue 样本关闭 3/11（27%）；贡献者样本 56 人。 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | **值得试用** | 81.7/100 | 中等 | 最近推送约 0 天前；社区健康 100%；活跃 Issue 样本关闭 0/6（0%），2 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [yetone/magpie](https://github.com/yetone/magpie) | **谨慎试用** | 64.6/100 | 中等 | 最近推送约 0 天前；社区健康 42%；活跃 Issue 样本关闭 1/30（3%），11 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **值得试用** | 77.8/100 | 中等 | 最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 2/9（22%），3 条开放 Issue 带风险信号；贡献者至少 100 人。 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | **值得试用** | 71.9/100 | 中等 | 最近推送约 0 天前；社区健康 62%；Issue 样本不足；贡献者样本 17 人。 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **谨慎试用** | 64.3/100 | 中等 | 最近推送约 2 天前；社区健康 42%；活跃 Issue 样本关闭 0/14（0%），2 条开放 Issue 带风险信号；贡献者样本 27 人。 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **谨慎试用** | 63.7/100 | 中等 | 最近推送约 15 天前；社区健康 57%；活跃 Issue 样本关闭 1/9（11%）；贡献者至少 100 人。 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **值得试用** | 70.6/100 | 中等 | 最近推送约 0 天前；社区健康 62%；活跃 Issue 样本关闭 0/5（0%），1 条开放 Issue 带风险信号；贡献者至少 100 人。 |
 
 ### 逐项判断
 
 #### 1. [stablyai/orca](https://github.com/stablyai/orca)
 
-- **是否值得使用**：**值得使用**（社区分 84.0/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 75%；活跃 Issue 样本关闭 0/1（0%）；贡献者至少 100 人。
-- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
-- **使用建议**：可列入优先试用清单；生产采用前仍需核对安全边界、数据处理和版本兼容性。
-
-#### 2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-- **是否值得使用**：**值得使用**（社区分 86.7/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 4/6（67%），2 条开放 Issue 带风险信号；贡献者至少 100 人。
-- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
-- **使用建议**：可列入优先试用清单；生产采用前仍需核对安全边界、数据处理和版本兼容性。
-
-#### 3. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-
-- **是否值得使用**：**值得试用**（社区分 72.0/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/1（0%）；贡献者样本 3 人。
-- **主要风险**：提交高度集中于单一贡献者。
+- **是否值得使用**：**值得试用**（社区分 73.6/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 75%；活跃 Issue 样本关闭 0/9（0%），1 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：近期活跃 Issue 样本关闭率偏低。
 - **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
 
-#### 4. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+#### 2. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
-- **是否值得使用**：**值得试用**（社区分 80.5/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 3/10（30%），3 条开放 Issue 带风险信号；贡献者至少 100 人。
-- **主要风险**：近期活跃 Issue 样本关闭率偏低；Bug/安全/回归类开放 Issue 信号较多。
+- **是否值得使用**：**谨慎试用**（社区分 65.2/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/5（0%）；贡献者样本 3 人。
+- **主要风险**：提交高度集中于单一贡献者。
+- **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
+
+#### 3. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+- **是否值得使用**：**值得使用**（社区分 85.5/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 4/8（50%），1 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
+- **使用建议**：可列入优先试用清单；生产采用前仍需核对安全边界、数据处理和版本兼容性。
+
+#### 4. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+
+- **是否值得使用**：**值得试用**（社区分 80.0/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 0/7（0%），6 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
 - **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
 
 #### 5. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-- **是否值得使用**：**谨慎试用**（社区分 66.0/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 57%；活跃 Issue 样本关闭 2/16（12%），2 条开放 Issue 带风险信号；贡献者样本 53 人。
+- **是否值得使用**：**谨慎试用**（社区分 69.6/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 57%；活跃 Issue 样本关闭 3/11（27%）；贡献者样本 56 人。
 - **主要风险**：未标注明确开源许可证；近期活跃 Issue 样本关闭率偏低。
 - **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
 
-#### 6. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+#### 6. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
-- **是否值得使用**：**值得使用**（社区分 95.0/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 85%；活跃 Issue 样本关闭 1/1（100%）；贡献者至少 100 人。
-- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
-- **使用建议**：可列入优先试用清单；生产采用前仍需核对安全边界、数据处理和版本兼容性。
-
-#### 7. [yetone/magpie](https://github.com/yetone/magpie)
-
-- **是否值得使用**：**谨慎试用**（社区分 68.3/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 42%；活跃 Issue 样本关闭 9/30（30%），2 条开放 Issue 带风险信号；贡献者至少 100 人。
-- **主要风险**：社区健康档案仅 42%；近期活跃 Issue 样本关闭率偏低；提交高度集中于单一贡献者。
-- **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
-
-#### 8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-
-- **是否值得使用**：**值得试用**（社区分 73.8/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 62%；活跃 Issue 样本关闭 0/5（0%），3 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **是否值得使用**：**值得试用**（社区分 81.7/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 100%；活跃 Issue 样本关闭 0/6（0%），2 条开放 Issue 带风险信号；贡献者至少 100 人。
 - **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
 - **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
 
-#### 9. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+#### 7. [yetone/magpie](https://github.com/yetone/magpie)
 
-- **是否值得使用**：**值得试用**（社区分 78.9/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 62%；Issue 样本不足；贡献者样本 74 人。
+- **是否值得使用**：**谨慎试用**（社区分 64.6/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 42%；活跃 Issue 样本关闭 1/30（3%），11 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：社区健康档案仅 42%；近期活跃 Issue 样本关闭率偏低；Bug/安全/回归类开放 Issue 信号较多；提交高度集中于单一贡献者。
+- **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
+
+#### 8. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
+- **是否值得使用**：**值得试用**（社区分 77.8/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 2/9（22%），3 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：近期活跃 Issue 样本关闭率偏低；Bug/安全/回归类开放 Issue 信号较多。
+- **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
+
+#### 9. [nexu-io/opengame](https://github.com/nexu-io/opengame)
+
+- **是否值得使用**：**值得试用**（社区分 71.9/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 62%；Issue 样本不足；贡献者样本 17 人。
 - **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
 - **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
 
 #### 10. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
-- **是否值得使用**：**谨慎试用**（社区分 68.6/100，中等置信度）
-- **社区评价**：最近推送约 1 天前；社区健康 42%；活跃 Issue 样本关闭 3/16（19%），1 条开放 Issue 带风险信号；贡献者样本 27 人。
+- **是否值得使用**：**谨慎试用**（社区分 64.3/100，中等置信度）
+- **社区评价**：最近推送约 2 天前；社区健康 42%；活跃 Issue 样本关闭 0/14（0%），2 条开放 Issue 带风险信号；贡献者样本 27 人。
 - **主要风险**：社区健康档案仅 42%；近期活跃 Issue 样本关闭率偏低；提交高度集中于单一贡献者。
 - **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
 
 #### 11. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
-- **是否值得使用**：**谨慎试用**（社区分 69.5/100，中等置信度）
-- **社区评价**：最近推送约 14 天前；社区健康 57%；活跃 Issue 样本关闭 1/8（12%）；贡献者至少 100 人。
+- **是否值得使用**：**谨慎试用**（社区分 63.7/100，中等置信度）
+- **社区评价**：最近推送约 15 天前；社区健康 57%；活跃 Issue 样本关闭 1/9（11%）；贡献者至少 100 人。
 - **主要风险**：近期活跃 Issue 样本关闭率偏低。
 - **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
 
-#### 12. [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
+#### 12. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-- **是否值得使用**：**谨慎试用**（社区分 71.8/100，中等置信度）
-- **社区评价**：最近推送约 0 天前；社区健康 87%；活跃 Issue 样本关闭 3/26（12%），6 条开放 Issue 带风险信号；贡献者样本 52 人。
-- **主要风险**：未标注明确开源许可证；近期活跃 Issue 样本关闭率偏低。
-- **使用建议**：建议在隔离环境、小规模验证，观察维护响应和版本稳定性后再扩大使用。
+- **是否值得使用**：**值得试用**（社区分 70.6/100，中等置信度）
+- **社区评价**：最近推送约 0 天前；社区健康 62%；活跃 Issue 样本关闭 0/5（0%），1 条开放 Issue 带风险信号；贡献者至少 100 人。
+- **主要风险**：未发现明显的维护与社区结构风险信号，但仍需自行验证安全性与兼容性。
+- **使用建议**：适合个人、PoC 或小团队验证；关键业务接入前建议完成回归测试和安全评估。
 
 <!-- AI_AGENT_COMMUNITY_REVIEW_END -->
 
