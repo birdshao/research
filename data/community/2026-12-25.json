@@ -1,0 +1,392 @@
+{
+  "generated_at": "2026-12-25T19:37:52.119712+00:00",
+  "methodology": {
+    "disclaimer": "GitHub-native heuristic; not a user survey, security audit, or production guarantee.",
+    "score_range": "0-100",
+    "weights": {
+      "community_profile_health": 20,
+      "contributor_breadth": 10,
+      "license_clarity": 5,
+      "recent_active_issue_sample": 25,
+      "recent_maintenance": 25,
+      "stars_and_forks_adoption": 15
+    }
+  },
+  "projects": [
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 72.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 13860,
+      "full_name": "stablyai/orca",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 213162,
+      "top_contributor_share": null,
+      "url": "https://github.com/stablyai/orca",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 70.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.2,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 3213,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "AGPL-3.0",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 77416,
+      "top_contributor_share": null,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 70.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 7243,
+      "full_name": "walidboulanouar/freefall",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 43540,
+      "top_contributor_share": null,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 71.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 18956,
+      "full_name": "BaaRai/ARTEX",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "AGPL-3.0",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 52593,
+      "top_contributor_share": null,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 69.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 2937,
+      "full_name": "wrong-nebula/sculta",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "GPL-3.0",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 38276,
+      "top_contributor_share": null,
+      "url": "https://github.com/wrong-nebula/sculta",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "设计、内容与多媒体 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 72.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 10773,
+      "full_name": "heygen-com/hyperframes",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "Apache-2.0",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 113788,
+      "top_contributor_share": null,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "Agent 框架、编排与平台",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 66.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 131,
+      "full_name": "future-agi/omega",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "Apache-2.0",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 5760,
+      "top_contributor_share": null,
+      "url": "https://github.com/future-agi/omega",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "研究、数据分析与垂直场景",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 70.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 1.46,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 47918,
+      "full_name": "affaan-m/ECC",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 328738,
+      "top_contributor_share": null,
+      "url": "https://github.com/affaan-m/ECC",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 70.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 4995,
+      "full_name": "yetone/magpie",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 52265,
+      "top_contributor_share": null,
+      "url": "https://github.com/yetone/magpie",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "编程、代码审查与开发者 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 66.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 2990,
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": null,
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 101821,
+      "top_contributor_share": null,
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "未标注明确开源许可证",
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "设计、内容与多媒体 Agent",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 72.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.0,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 9080,
+      "full_name": "Leonxlnx/taste-skill",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 133532,
+      "top_contributor_share": null,
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    },
+    {
+      "category": "研究、数据分析与垂直场景",
+      "closed_issue_sample_count": 0,
+      "community_health_percentage": null,
+      "community_score": 70.5,
+      "confidence": "较低",
+      "contributor_count_sample": 0,
+      "contributors_at_least_100": false,
+      "days_since_push": 0.29,
+      "errors": [
+        "community_profile: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "issues: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out ",
+        "contributors: GitHub API HTTP 403: {\"message\":\"API rate limit exceeded for 3.42.157.142. (But here's the good news: Authenticated requests get a higher rate limit. Check out "
+      ],
+      "forks": 6863,
+      "full_name": "HKUDS/Vibe-Trading",
+      "issue_close_ratio": null,
+      "issue_engagement_ratio": null,
+      "issue_sample_count": 0,
+      "license": "MIT",
+      "risky_open_issue_ratio": null,
+      "risky_open_issue_sample_count": 0,
+      "signal_coverage": 0.0,
+      "stars": 43705,
+      "top_contributor_share": null,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "verdict": "信息不足，建议先小范围试用",
+      "warnings": [
+        "可用社区信号有限"
+      ]
+    }
+  ],
+  "report_date": "2026-12-25",
+  "schema_version": 1
+}
