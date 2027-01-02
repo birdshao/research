@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import argparse
-import csv
 import datetime as dt
 import json
 import math
@@ -15,7 +14,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from typing import Any, Iterable, Mapping, Sequence
+from typing import Any, Iterable, Mapping, Protocol, Sequence
 
 import enrich_report as intro
 
@@ -50,6 +49,12 @@ def topics(repo: Mapping[str, Any]) -> list[str]:
     if isinstance(value, Iterable):
         return [str(item).strip() for item in value if str(item).strip()]
     return []
+
+
+class CommunityClient(Protocol):
+    def profile(self, full_name: str) -> Mapping[str, Any] | None: ...
+    def issues(self, full_name: str) -> Sequence[Mapping[str, Any]]: ...
+    def contributors(self, full_name: str) -> Sequence[Mapping[str, Any]]: ...
 
 
 class GitHubCommunityClient:
@@ -147,7 +152,7 @@ def safe_call(label: str, operation: Any, errors: list[str]) -> tuple[Any, bool]
         return None, False
 
 
-def collect_signals(repo: Mapping[str, Any], client: GitHubCommunityClient) -> Review:
+def collect_signals(repo: Mapping[str, Any], client: CommunityClient) -> Review:
     full_name = str(repo.get("full_name", ""))
     errors: list[str] = []
     profile, profile_ok = safe_call("community_profile", lambda: client.profile(full_name), errors)
@@ -394,7 +399,7 @@ def enrich(
     report_path: Path,
     csv_path: Path,
     output_json: Path,
-    client: GitHubCommunityClient,
+    client: CommunityClient,
     top_n: int = 12,
 ) -> list[Path]:
     rows = intro.load_rows(csv_path)
@@ -414,7 +419,7 @@ def enrich(
 
     payload = {
         "schema_version": 1,
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "generated_at": dt.datetime.now(dt.UTC).isoformat(),
         "report_date": day,
         "methodology": {
             "score_range": "0-100",

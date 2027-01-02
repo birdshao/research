@@ -42,8 +42,8 @@ def parse_time(value: Any) -> dt.datetime | None:
     except ValueError:
         return None
     if parsed.tzinfo is None:
-        parsed = parsed.replace(tzinfo=dt.timezone.utc)
-    return parsed.astimezone(dt.timezone.utc)
+        parsed = parsed.replace(tzinfo=dt.UTC)
+    return parsed.astimezone(dt.UTC)
 
 
 def load_json(path: Path) -> Any:
@@ -239,7 +239,7 @@ def collect_repositories(
     if successful == 0:
         raise RuntimeError("All GitHub searches failed")
 
-    now = dt.datetime.now(dt.timezone.utc)
+    now = dt.datetime.now(dt.UTC)
     repos: list[Repo] = []
     for raw in candidates.values():
         repo = normalize(raw)
@@ -320,8 +320,9 @@ def percentile(repositories: Sequence[Mapping[str, Any]], key: str) -> list[floa
     parsed: list[float | None] = []
     positive: list[float] = []
     for repo in repositories:
+        raw_value = repo.get(key)
         try:
-            value = float(repo.get(key)) if repo.get(key) is not None else None
+            value = float(raw_value) if raw_value is not None else None
         except (TypeError, ValueError):
             value = None
         if value is None or not math.isfinite(value) or value <= 0:
@@ -351,7 +352,7 @@ def enrich_metrics(
     previous, weekly = snapshot_map(previous_snapshot), snapshot_map(weekly_snapshot)
     previous_days = safe_int(previous_snapshot.get("_comparison_days")) if previous_snapshot else 0
     weekly_days = safe_int(weekly_snapshot.get("_comparison_days")) if weekly_snapshot else 0
-    now = dt.datetime.combine(today, dt.time.min, tzinfo=dt.timezone.utc)
+    now = dt.datetime.combine(today, dt.time.min, tzinfo=dt.UTC)
 
     for repo in repositories:
         name, stars, forks = str(repo["full_name"]), safe_int(repo["stars"]), safe_int(repo["forks"])
@@ -409,11 +410,14 @@ def sort_hot(repositories: Sequence[Repo]) -> list[Repo]:
 
 
 def sort_emerging(repositories: Sequence[Repo], config: Mapping[str, Any]) -> list[Repo]:
-    candidates = [
-        repo for repo in repositories
-        if float(repo.get("age_days") if repo.get("age_days") is not None else 99999) <= int(config["emerging_max_age_days"])
-        and safe_int(repo.get("stars")) >= int(config["emerging_minimum_stars"])
-    ]
+    candidates = []
+    for repo in repositories:
+        raw_age = repo.get("age_days")
+        age_days = float(raw_age) if raw_age is not None else 99999.0
+        if age_days <= int(config["emerging_max_age_days"]) and safe_int(repo.get("stars")) >= int(
+            config["emerging_minimum_stars"]
+        ):
+            candidates.append(repo)
     return sorted(candidates, key=lambda x: (float(x.get("emerging_score") or 0), float(x.get("lifetime_star_velocity") or 0), safe_int(x.get("stars"))), reverse=True)
 
 
@@ -576,7 +580,7 @@ if __name__ == "__main__":
     try:
         raise SystemExit(main())
     except KeyboardInterrupt:
-        raise SystemExit(130)
+        raise SystemExit(130) from None
     except Exception as exc:
         log(f"ERROR: {exc}")
         raise
